@@ -1,21 +1,23 @@
-# Hi there, I'm Rob Zellem 👋
+# Hi there, I'm Rob Zellem, Ph.D. 👋
 
-I am an astrophysicist at NASA's Goddard Space Flight Center (GSFC), specializing in exoplanet atmospheres, transit spectroscopy, and science communications. I am deeply passionate about bridging the gap between rigorous technical science and public engagement, with a focus on shaping the future of the Habitable Worlds Observatory (HWO).
+**Astrophysicist | Data Scientist | Science Communicator**  
+*NASA Goddard Space Flight Center (GSFC)*
 
-## 🔭 Current Work
-* **Habitable Worlds Observatory (HWO):** Conducting extensive trade studies on exoplanet transit spectroscopy, atmospheric retrievals, and hardware architectures to optimize science yield.
-* **Exoplanet Atmospheres:** Running clear and cloudy forward models, Mie scattering simulations, and high-resolution spectral retrievals for targets like WASP-43b, TOI-421 b, and TRAPPIST-1e.
-* **Science Communications:** Building community engagement frameworks and public outreach strategies for next-generation flagship missions.
-* **Roman Space Telescope:** Adapting stellar activity correction frameworks to quantify systematic errors in reflected-light direct imaging for both HWO and Roman CGI.
+I specialize in exoplanet atmospheres, transit spectroscopy, and science communications. My career is driven by a dual passion: executing highly technical exoplanet atmospheric modeling and translating those complex concepts into compelling narratives for the broader science community and the public.
 
-## 🚀 Technical Expertise
-* **Languages & Tools:** Python, LaTeX, Git, High-Performance Computing (HPC)
-* **Modeling Codes:** POSEIDON, MultiNest, High Resolution Imager (HRI) ETC frameworks
-* **Data & Facilities:** JWST, HST, TRAPPIST-1, Roman Space Telescope, GSFC ADAPT
+### 🌐 [Click Here to Visit My Full Professional Portfolio Website](https://rzellem.github.io)
 
-## 📫 Let's Connect
-* **GitHub:** [@rzellem](https://github.com/rzellem)
-* **Institution:** NASA Goddard Space Flight Center (GSFC)
+---
+
+### 🔭 At a Glance
+* **Habitable Worlds Observatory (HWO):** Co-lead for Science Community Engagement and Project Science Team Member. Leading comprehensive transit spectroscopy trade studies.
+* **Exoplanet Watch:** Project Scientist & Lead for NASA's global citizen science project for observing transiting exoplanets.
+* **Roman Space Telescope:** Project Science Team Member, communications advocate, and founder of the Roman Virtual Lecture Series.
+* **Missions:** HWO, Roman, Pandora, Ariel (CASE)
+
+### 📫 Let's Connect
+* 📧 **Email:** robert.t.zellem@nasa.gov
+* 📄 **Publications:** [View on SciX](https://scixplorer.org/search?p=1&q=zellem&sort=score+desc&sort=date+desc&d=astrophysics)
 
 <br>
 
